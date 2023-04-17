@@ -18,18 +18,27 @@
 * employee type id
 * employee type
 
+### VacationRequest Table:
+* request id
+* user id
+* start date
+* end date
+* request status
+
 
 ## User stories
 
 As a HEAD NURSE by pressing a button I create a new employee
 
-As a HEAD NURSE by pressing a button I get the list of employees
+As a HEAD NURSE by pressing a button I get the list of employees (+ remaining vacation days)
 
 As a HEAD NURSE by pressing a button I amend the details of an employee 
 
 As a HEAD NURSE by pressing a button I delete an employee (set status to inactive)
 
 As a NURSE by selecting specific dates I send vacation request to HEAD NURSE
+
+As a HEAD NURSE by listing vacations requests I can approve or decline requests
 
 As a NURSE by pressing a button I can check my own working days
 
