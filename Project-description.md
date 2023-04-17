@@ -11,4 +11,6 @@ Project parts:
 * roster management
 * attendance management
 * payroll management
-* statistics
+* employee statistics
+* labor cost forecast
+
