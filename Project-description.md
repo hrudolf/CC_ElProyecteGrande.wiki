@@ -3,7 +3,7 @@
 
 Creating a roster for the medical task on paper is a painstaking task. Plenty of constraints and personal requests affect its final version. 
 
-The purpose of this application is to provide an effective solution to create rosters for the medical staff and manage attendance.
+A rostering app is a workforce management tool that allows you to electronically organize, manage, and communicate your employees' roster using a single platform. You and your employees can use the app to schedule and swap shifts, track time, manage overtime, reconcile timesheets and payroll, and forecast labor costs.
 
 
 Project parts:
