@@ -7,10 +7,11 @@ A rostering app is a workforce management tool that allows you to electronically
 
 
 Major building blocks of the app:
-* user management
-* roster management
-* attendance management
-* payroll management
+* department 
+* user 
+* roster 
+* attendance 
+* payroll 
 * employee statistics
 * labor cost forecast
 
