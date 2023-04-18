@@ -12,7 +12,7 @@ In this app everybody who has access to the program is considered a user. They m
 * weekly working days
 * vacation days
 * employee type -> head nurse, head of shift, nurse, accountant
-* user type -> TODO: authentication
+* access right -> TODO: authentication
 * employment status
 * salary (monthly gross)
 
