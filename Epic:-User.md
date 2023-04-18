@@ -1,3 +1,5 @@
+In this app everybody who has access to the program is considered a user. They might have different responsibilities though for instance nurse, head nurse, accountant, etc.
+
 ## Databases
 
 ### User Table:
