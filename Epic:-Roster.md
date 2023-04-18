@@ -7,7 +7,7 @@
 * roster id
 * date
 * shift -> foreign key from shift table
-* employee -> foreign key from user table
+* employee -> foreign key from employee table
 * attendance
 
 ## User stories
