@@ -30,13 +30,17 @@ In this app everybody who has access to the program is considered a user. They m
 
 ## User stories
 
-As a HEAD NURSE by pressing a button I create a new employee
+### User data management
 
-As a HEAD NURSE by pressing a button I get the list of employees (+ remaining vacation days)
+OK - As a HEAD NURSE by pressing a button I create a new employee
 
-As a HEAD NURSE by pressing a button I amend the details of an employee 
+OK - As a HEAD NURSE by pressing a button I get the list of employees (+ remaining vacation days)
 
-As a HEAD NURSE by pressing a button I delete an employee (set status to inactive)
+OK - As a HEAD NURSE by pressing a button I amend the details of an employee 
+
+OK - As a HEAD NURSE by pressing a button I delete an employee (set status to inactive)
+
+### Vacation requests
 
 As a NURSE by selecting specific dates I send vacation request to HEAD NURSE
 
