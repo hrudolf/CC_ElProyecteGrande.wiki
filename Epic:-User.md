@@ -2,9 +2,9 @@ In this app everybody who has access to the program is considered a user. They m
 
 ## Databases
 
-### User Table:
+### Employee Table:
 
-* user id
+* employee id
 * first name
 * last name
 * date of birth
@@ -22,7 +22,7 @@ In this app everybody who has access to the program is considered a user. They m
 
 ### VacationRequest Table:
 * request id
-* user id
+* employee id
 * start date
 * end date
 * request status
@@ -30,7 +30,7 @@ In this app everybody who has access to the program is considered a user. They m
 
 ## User stories
 
-### User data management
+### Employee data management
 
 OK - As a HEAD NURSE by pressing a button I create a new employee
 
