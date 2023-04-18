@@ -15,10 +15,12 @@ In this app everybody who has access to the program is considered a user. They m
 * access right -> TODO: authentication
 * employment status
 * salary (monthly gross)
+* IsDeleted
 
 ### EmployeeType Table:
 * employee type id
 * employee type
+* IsDeleted
 
 
 ## User stories
