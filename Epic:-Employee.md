@@ -20,13 +20,6 @@ In this app everybody who has access to the program is considered a user. They m
 * employee type id
 * employee type
 
-### VacationRequest Table:
-* request id
-* employee id
-* start date
-* end date
-* request status
-
 
 ## User stories
 
@@ -39,12 +32,4 @@ OK - As a HEAD NURSE by pressing a button I get the list of employees (+ remaini
 OK - As a HEAD NURSE by pressing a button I amend the details of an employee 
 
 OK - As a HEAD NURSE by pressing a button I delete an employee (set status to inactive)
-
-### Vacation requests
-
-As a NURSE by selecting specific dates I send vacation request to HEAD NURSE
-
-As a HEAD NURSE by listing vacations requests I can approve or decline requests
-
-As a NURSE by pressing a button I can check my own working days
 
